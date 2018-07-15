@@ -2,3 +2,4 @@
 ### Authentication
 https://scotch.io/tutorials/the-anatomy-of-a-json-web-token
 https://github.com/cornflourblue/react-redux-jwt-authentication-example
+http://jasonwatmore.com/post/2017/12/07/react-redux-jwt-authentication-tutorial-example
